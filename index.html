@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102b2a">
+  <meta name="description" content="Nour Private Wealth offers a personalized perspective on family office wealth management, legacy stewardship, succession planning and intergenerational wealth transfer.">
+  <meta property="og:title" content="Nour Private Wealth Canada">
+  <meta property="og:description" content="Thoughtful wealth management for families building a lasting legacy.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://nourprivatewealth.com/ca/wp-content/uploads/sites/2/2025/09/Bird60px.png">
+  <title>Nour Private Wealth Canada | Family Wealth Management</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+  <style>
+    :root{--deep:#102b2a;--green:#234b45;--gold:#c7a96b;--cream:#f7f5ef;--ink:#182724;--muted:#65736e;--white:#fff}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--cream);color:var(--ink);font-family:"DM Sans",Arial,sans-serif;line-height:1.7}
+    a{color:inherit}
+    .wrap{width:min(1160px,calc(100% - 48px));margin-inline:auto}
+    header{background:var(--deep);color:var(--white);border-bottom:1px solid #ffffff20}
+    .nav{min-height:92px;display:flex;align-items:center;justify-content:space-between;gap:28px}
+    .brand{display:flex;align-items:center;gap:14px;text-decoration:none;font-size:14px;letter-spacing:.12em;text-transform:uppercase;font-weight:600}
+    .brand img{width:45px;height:45px;object-fit:contain}
+    nav{display:flex;align-items:center;gap:28px}
+    nav a{font-size:13px;text-decoration:none;color:#e1e9e5}
+    nav a:hover,.text-link:hover{color:var(--gold)}
+    .nav-cta{border:1px solid #c7a96b;padding:10px 16px;border-radius:2px}
+    .hero{background:var(--deep);color:var(--white);padding:104px 0 112px;position:relative;overflow:hidden}
+    .hero:after{content:"";position:absolute;width:520px;height:520px;border:1px solid #c7a96b35;border-radius:50%;right:-115px;top:-190px;box-shadow:0 0 0 48px #c7a96b0b,0 0 0 100px #c7a96b08}
+    .eyebrow{color:var(--gold);font-size:11px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;margin:0 0 22px}
+    h1,h2,h3{font-family:"Playfair Display",Georgia,serif;font-weight:500;line-height:1.16}
+    h1{font-size:clamp(42px,6vw,76px);max-width:790px;margin:0 0 25px;letter-spacing:-.025em}
+    .hero-copy{max-width:630px;color:#d5dfda;font-size:17px}
+    .hero-actions{display:flex;gap:16px;flex-wrap:wrap;margin-top:34px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 20px;text-decoration:none;font-size:13px;font-weight:600;letter-spacing:.02em;border:1px solid var(--gold);transition:.2s}
+    .btn-primary{background:var(--gold);color:#182724}
+    .btn-primary:hover{background:#d7bd88}
+    .btn-outline{color:white}
+    .btn-outline:hover{background:#ffffff12}
+    .hero-note{margin-top:56px;color:#aebeb7;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+    .intro{padding:92px 0 84px;display:grid;grid-template-columns:.7fr 1.3fr;gap:70px;align-items:start}
+    .section-label{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#9a7c40;font-weight:700;margin:6px 0 18px}
+    h2{font-size:clamp(32px,4vw,49px);margin:0 0 24px;color:var(--deep)}
+    .intro p,.content p{color:#53625c;font-size:15px;margin:0 0 18px}
+    .principles{background:#eae9df;padding:70px 0}
+    .principles-head{max-width:650px;margin-bottom:36px}
+    .principles-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+    .principle{padding:28px 26px;border-top:2px solid var(--gold);background:#f7f5ef}
+    .principle .num{font-size:11px;color:#9a7c40;letter-spacing:.16em}
+    .principle h3{font-size:23px;margin:17px 0 12px;color:var(--deep)}
+    .principle p{font-size:14px;color:#65736e;margin:0}
+    .content{padding:90px 0;display:grid;grid-template-columns:1fr 1fr;gap:70px}
+    .content h2{max-width:500px}
+    .content .aside{padding:30px;border-left:1px solid #c7a96b;background:#efeee6}
+    .aside p{font-family:"Playfair Display",Georgia,serif;font-size:23px;line-height:1.5;color:var(--deep)}
+    .links{background:var(--deep);color:white;padding:78px 0}
+    .links h2{color:white}
+    .link-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:32px}
+    .link-card{display:flex;flex-direction:column;justify-content:space-between;min-height:170px;padding:24px;border:1px solid #ffffff30;text-decoration:none;transition:.2s}
+    .link-card:hover{border-color:var(--gold);background:#ffffff08}
+    .link-card span{color:var(--gold);font-size:11px;letter-spacing:.16em;text-transform:uppercase}
+    .link-card strong{font-family:"Playfair Display",Georgia,serif;font-size:22px;font-weight:500;line-height:1.3}
+    .link-card em{font-size:12px;color:#d4dfd9;font-style:normal;margin-top:14px}
+    .contact{padding:88px 0;display:grid;grid-template-columns:1fr 1fr;gap:60px}
+    .contact-copy p{color:#65736e}
+    .contact-list{display:grid;gap:18px;margin-top:28px}
+    .contact-item{padding-bottom:16px;border-bottom:1px solid #d8d9d0}
+    .contact-item small{display:block;color:#9a7c40;text-transform:uppercase;font-size:10px;letter-spacing:.16em;font-weight:700;margin-bottom:5px}
+    .contact-item a,.contact-item address{text-decoration:none;font-style:normal;color:var(--deep);font-size:15px}
+    .socials{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+    .socials a{font-size:12px;text-decoration:none;border:1px solid #cfd2c8;padding:9px 12px}
+    .socials a:hover{border-color:var(--gold);color:#80652e}
+    footer{background:#0b201f;color:#c4d0ca;padding:24px 0;font-size:11px}
+    .footer-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    footer a{color:#e1c98f;text-decoration:none}
+    @media(max-width:760px){
+      .wrap{width:min(100% - 36px,1160px)}
+      .nav{padding:18px 0;align-items:flex-start;flex-direction:column;gap:16px}
+      nav{gap:16px;flex-wrap:wrap}
+      .hero{padding:76px 0 78px}
+      .intro,.content,.contact{grid-template-columns:1fr;gap:28px;padding:66px 0}
+      .principles{padding:60px 0}
+      .principles-grid,.link-grid{grid-template-columns:1fr}
+      .link-card{min-height:140px}
+      .hero:after{right:-330px}
+    }
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#" aria-label="Nour Private Wealth home">
+        <img src="https://nourprivatewealth.com/ca/wp-content/uploads/sites/2/2025/09/Bird60px.png" alt="Nour Private Wealth logo">
+        <span>Nour Private Wealth<br>Canada</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="https://nourprivatewealth.com/ca/institutional/family-offices/">Family Office</a>
+        <a href="https://nourprivatewealth.com/ca/private-wealth/wealth-planning/">Wealth Planning</a>
+        <a class="nav-cta" href="https://nourprivatewealth.com/ca/contact-us/">Contact us</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <p class="eyebrow">Family Office &amp; Private Wealth</p>
+        <h1>A lasting legacy begins with thoughtful decisions.</h1>
+        <p class="hero-copy">A personalized perspective on family office wealth management for families navigating the many dimensions of preserving and stewarding substantial wealth.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">Arrange a confidential discussion</a>
+          <a class="btn btn-outline" href="#approach">Discover our approach</a>
+        </div>
+        <div class="hero-note">Your family’s vision. Considered across generations.</div>
+      </div>
+    </section>
+
+    <section class="wrap intro" id="approach">
+      <div>
+        <p class="section-label">A considered perspective</p>
+        <h2>Wealth is more than what you own.</h2>
+      </div>
+      <div>
+        <p>A lasting family legacy is built through thoughtful decisions, shared values, and a clear vision for generations to come. Nour Private Wealth brings a personalized perspective to family office wealth management, helping ultra high net families consider the many dimensions of preserving and stewarding substantial wealth.</p>
+        <p>From coordinating long-term financial priorities and investment considerations to succession planning and intergenerational wealth transfer, a cohesive approach can help families navigate complexity with greater clarity.</p>
+        <p>Beyond financial assets, family wealth often represents decades of dedication, entrepreneurial achievement, and deeply held aspirations for the future. Protecting that legacy requires careful consideration of individual family circumstances, evolving priorities, and the responsibilities that accompany significant wealth.</p>
+      </div>
+    </section>
+
+    <section class="principles">
+      <div class="wrap">
+        <div class="principles-head">
+          <p class="section-label">Our perspective</p>
+          <h2>Clarity for today. Continuity for tomorrow.</h2>
+        </div>
+        <div class="principles-grid">
+          <article class="principle">
+            <span class="num">01 / FAMILY VISION</span>
+            <h3>Relationship-led</h3>
+            <p>We place your family’s vision at the centre of the conversation, with attention to individual circumstances and evolving priorities.</p>
+          </article>
+          <article class="principle">
+            <span class="num">02 / THE WIDER PICTURE</span>
+            <h3>Thoughtfully coordinated</h3>
+            <p>Consider long-term financial priorities, investment considerations and succession planning as connected parts of your family’s wealth.</p>
+          </article>
+          <article class="principle">
+            <span class="num">03 / GENERATIONS</span>
+            <h3>Legacy-minded</h3>
+            <p>Work toward greater continuity between present decisions and the aspirations your family holds for future generations.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap content" id="services">
+      <div>
+        <p class="section-label">A cohesive approach</p>
+        <h2>Give your family’s legacy the thoughtful attention it deserves.</h2>
+        <p>Nour Private Wealth values a relationship-led approach that places your family's vision at the centre of the conversation. By considering the wider financial picture, families can work towards greater continuity between present decisions and future ambitions.</p>
+        <a class="btn btn-primary" href="#contact">Start a conversation</a>
+      </div>
+      <aside class="aside">
+        <p>“A clear vision, shared values and thoughtful decisions can help families navigate complexity with greater clarity.”</p>
+      </aside>
+    </section>
+
+    <section class="links" aria-labelledby="links-title">
+      <div class="wrap">
+        <p class="section-label">Explore Nour Private Wealth</p>
+        <h2 id="links-title">Learn more about our services.</h2>
+        <div class="link-grid">
+          <a class="link-card" href="https://nourprivatewealth.com/ca/institutional/family-offices/" target="_blank" rel="noopener noreferrer">
+            <span>01 / Family offices</span>
+            <strong>Family Office Wealth Management</strong>
+            <em>Explore family office services ↗</em>
+          </a>
+          <a class="link-card" href="https://nourprivatewealth.com/ca/private-wealth/" target="_blank" rel="noopener noreferrer">
+            <span>02 / Private wealth</span>
+            <strong>Private Wealth Management Company</strong>
+            <em>Discover private wealth management ↗</em>
+          </a>
+          <a class="link-card" href="https://nourprivatewealth.com/ca/wealth-management-ultra-high-net-worth-individuals/" target="_blank" rel="noopener noreferrer">
+            <span>03 / Ultra high net worth</span>
+            <strong>Wealth Management for High Net Worth Individuals</strong>
+            <em>Learn about wealth management ↗</em>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap contact" id="contact">
+      <div class="contact-copy">
+        <p class="section-label">Begin a conversation</p>
+        <h2>Let’s discuss your family’s wealth management objectives.</h2>
+        <p>Contact Nour Private Wealth to arrange a confidential discussion about your family wealth management objectives.</p>
+        <a class="btn btn-primary" href="tel:+18555459090">Call +1 855-545-9090</a>
+      </div>
+      <div>
+        <div class="contact-list">
+          <div class="contact-item">
+            <small>Phone</small>
+            <a href="tel:+18555459090">+1 855-545-9090</a>
+          </div>
+          <div class="contact-item">
+            <small>Address</small>
+            <address>2845 Bristol Cir, Oakville, ON L6H 6X5, Canada</address>
+            <a href="https://maps.app.goo.gl/4wHXBVbdSoqREAfu5" target="_blank" rel="noopener noreferrer">View on Google Maps ↗</a>
+          </div>
+          <div class="contact-item">
+            <small>Connect</small>
+            <div class="socials">
+              <a href="https://www.facebook.com/nourprivatewealth" target="_blank" rel="noopener noreferrer">Facebook ↗</a>
+              <a href="https://www.instagram.com/nour_private_wealth/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+              <a href="https://www.linkedin.com/company/nour-private-wealth-inc/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <small>Mobile apps</small>
+            <div class="socials">
+              <a href="https://play.google.com/store/apps/details?id=ca.npw.app2&amp;pcampaignid=web_share" target="_blank" rel="noopener noreferrer">Google Play ↗</a>
+              <a href="https://apps.apple.com/ca/app/npw/id1563906704" target="_blank" rel="noopener noreferrer">App Store ↗</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <span>© <span id="year">2026</span> Nour Private Wealth Canada. All rights reserved.</span>
+      <span>Thoughtful wealth management for generations.</span>
+    </div>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
