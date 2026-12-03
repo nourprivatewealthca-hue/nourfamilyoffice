@@ -1,0 +1,9 @@
+{
+  "name": "Nour Private Wealth Canada",
+  "short_name": "Nour Private Wealth",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f7f5ef",
+  "theme_color": "#102b2a",
+  "icons": []
+}
