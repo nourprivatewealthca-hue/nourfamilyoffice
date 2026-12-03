@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-# After deployment, replace this placeholder with your actual sitemap URL:
-# Sitemap: https://nourprivatewealthca.github.io/nourfamilyoffice/sitemap.xml
+Sitemap: https://nourprivatewealthca.github.io/nourfamilyoffice/sitemap.xml
